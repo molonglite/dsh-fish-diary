@@ -1,0 +1,5 @@
+# DSH "fish diary"
+# 这一行激活「宿主半边」：注册 diary 工具，让我自己记重要的事。
+- insert:
+    - id: fish-diary
+      name: 'dsh-fish-diary'
